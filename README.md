@@ -1,6 +1,6 @@
 ## Hi, I'm Jeremy (Ngai Sew Poh)!
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Jeremy-Ngai-Sew-Poh)](https://git.io/streak-stats)
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 Contact: jeremyngai2970@gmail.com
 
