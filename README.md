@@ -1,5 +1,7 @@
 ## Hi, I'm Jeremy (Ngai Sew Poh)!
 
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Jeremy-Ngai-Sew-Poh)](https://git.io/streak-stats)
+
 Contact: jeremyngai2970@gmail.com
 
 Instructables Profile: https://www.instructables.com/member/Jeremy%20Ngai
